@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar with CSS Grid Layout</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-areas:
+                "header header header"
+                "nav nav nav"
+                "menu main main"
+                "menu main main"
+                "footer footer footer";
+            background-color: #333;
+        }
+
+        .grid-container>div {
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .grid-item1 {
+            grid-area: header;
+            background-color: #ec8787;
+        }
+
+        .grid-item2 {
+            grid-area: nav;
+            background-color: #effd84;
+        }
+
+        .grid-item3 {
+            grid-area: menu;
+            background-color: #bae994;
+        }
+
+        .grid-item4 {
+            grid-area: main;
+            background-color: #50d3f4;
+        }
+
+        .grid-item5 {
+            grid-area: footer;
+            background-color: #ed2091;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background-color: #333;
+        }
+
+        .navbar a {
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .navbar a:hover {
+            background-color: #eaf3a4;
+            color: black;
+        }
+
+        .mySlides {
+            height: 300px;
+            width: 300px;
+        }
+
+        /**********************************/
+
+        /* Styling Footer */
+
+        /**********************************/
+
+        /*** Adding Styles to Company Details ***/
+
+        .company-details {
+
+            overflow: hidden;
+
+            padding: 3em 0em;
+
+            background: #000000;
+
+            text-align: center;
+
+            margin-top: 5em;
+
+        }
+
+        #footer #col1,
+
+        #footer #col2,
+
+        #footer #col3 {
+
+            float: left;
+
+            width: 320px;
+
+            padding: 0px 40px 0px 40px;
+
+        }
+
+        #footer #icon {
+
+            display: block;
+
+            margin-bottom: 1em;
+
+            font-size: 3em;
+
+        }
+
+        /*** Adding Styles to Copyright Div ***/
+
+        .copyright {
+
+            overflow: hidden;
+
+            padding: 3em 0em;
+
+            border-top: 20px solid rgba(255, 255, 255, 0.08);
+
+            text-align: center;
+
+            background: #4CAF50;
+
+        }
+
+        .copyright p {
+
+            letter-spacing: 1px;
+
+            font-size: 0.90em;
+
+            color: rgba(255, 255, 255, 0.6);
+
+        }
+
+        .copyright a {
+
+            text-decoration: none;
+
+            color: rgba(255, 255, 255, 0.8);
+
+        }
+
+        /* Styling Social Icons */
+
+        ul.contact {
+
+            margin: 0;
+
+            padding: 2em 0em 0em 0em;
+
+            list-style: none;
+
+        }
+
+        ul.contact li {
+
+            display: inline-block;
+
+            padding: 0em 0.10em;
+
+            font-size: 1em;
+
+        }
+
+        ul.contact li a {
+
+            color: #fffdfd;
+
+            display: inline-block;
+
+            background: #4C93B9;
+
+            width: 40px;
+
+            height: 40px;
+
+            line-height: 40px;
+
+            text-align: center;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid-container">
+
+        <div class="grid-item1">
+            <h1>
+                <img src="logo wonders.jpg" style="width: 100px;">
+                WONDERS OF THE WORLD
+            </h1>
+
+        </div>
+        <div class="grid-item2">
+            <div class="navbar">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="grid-item3">
+            <h4>diffrent wonders </h4>
+            <ul>
+                <li><a href="#"> Taj Mahal</a>
+
+                </li>
+                <li><a href="#">Machu Pichu</a></li>
+                <li><a href="#">coloseenum</a></li>
+                <li><a href="#">china wall</a></li>
+                <li><a href="#">Chichén itza</a></li>
+                <li><a href="#">Petra</a></li>
+                <li><a href="#">christ the redeemer</a></li>
+            </ul>
+        </div>
+        <div class="grid-item4">
+            <h1>7 Wonders of the World</h1>
+            <img class="mySlides" src="Taj_Mahal.PNG">
+            <img class="mySlides" src="christ.jpeg">
+            <img class="mySlides" src="Chichén Itzá.jpeg">
+            <img class="mySlides" src="China_Wall.PNG">
+            <img class="mySlides" src="Coloseenum.PNG">
+            <img class="mySlides" src="Petra.jpeg">
+            <img class="mySlides" src="Machu_Pichu.PNG">
+
+
+        </div>
+        <div class="grid-item5"><footer id="footer">
+        
+            <div class="company-details">
+        
+                <div class="row">
+        
+                    <div id="col1">
+        
+                        <span id="icon" class="fa fa-map-marker"></span>
+        
+                        <span>
+        
+                            710-B, italy , pizzaria, downtown,
+        
+                            <br />Sector-142, Noida
+        
+                        </span>
+        
+                    </div>
+        
+                    <div id="col2">
+        
+                        <span id="icon" class="fa fa-phone"></span>
+        
+                        <span>
+        
+                            Telephone: +91-546378267
+        
+                        </span>
+        
+                    </div>
+        
+                    <div id="col3">
+        
+                        <span id="icon" class="fa fa-envelope"></span>
+        
+                        <span>ironman@gmail.com</span>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+            <!-- Copyright Section -->
+        
+            <div class="copyright">
+        
+                <p>© All rights reserved | VAY</p>
+        
+                <ul class="contact">
+        
+                    <li>
+        
+                        <a href="#" class="fa fa-twitter"></a>
+        
+                    </li>
+        
+                    <li>
+        
+                        <a href="#" class="fa fa-facebook"></a>
+        
+                    </li>
+        
+                    <li>
+        
+                        <a href="#" class="fa fa-pinterest-p"></a>
+        
+                    </li>
+        
+                </ul>
+        
+            </div>
+        
+        </footer></div>
+
+    </div>
+
+    <script>
+        // Automatic Slideshow - change image every 3 seconds
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) { myIndex = 1 }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 3000);
+        }
+    </script>
+
+</body>
+
+</html>
